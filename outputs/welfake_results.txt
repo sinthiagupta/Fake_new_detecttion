@@ -1,0 +1,33 @@
+WELFake Dataset - Out of Distribution Test
+============================================================
+
+RNN Accuracy on WELFake: 0.8500
+              precision    recall  f1-score   support
+
+        Real       0.81      0.92      0.86      2514
+        Fake       0.91      0.78      0.84      2486
+
+    accuracy                           0.85      5000
+   macro avg       0.86      0.85      0.85      5000
+weighted avg       0.86      0.85      0.85      5000
+
+BiLSTM Accuracy on WELFake: 0.8490
+              precision    recall  f1-score   support
+
+        Real       0.81      0.92      0.86      2514
+        Fake       0.91      0.78      0.84      2486
+
+    accuracy                           0.85      5000
+   macro avg       0.86      0.85      0.85      5000
+weighted avg       0.86      0.85      0.85      5000
+
+BERT Accuracy on WELFake: 0.8856
+              precision    recall  f1-score   support
+
+        Real       0.84      0.96      0.89      2514
+        Fake       0.95      0.81      0.88      2486
+
+    accuracy                           0.89      5000
+   macro avg       0.89      0.89      0.88      5000
+weighted avg       0.89      0.89      0.88      5000
+

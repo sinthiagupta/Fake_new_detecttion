@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+nltk
+lime
+shap
+transformers
+torch
+fastapi
+uvicorn
+python-multipart
+datasets

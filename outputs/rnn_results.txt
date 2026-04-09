@@ -1,0 +1,19 @@
+Model: RNN
+Accuracy: 0.9806
+F1 Score: 0.982
+Precision: 0.985
+Recall: 0.979
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Fake       0.98      0.98      0.98      3580
+        Real       0.99      0.98      0.98      4235
+
+    accuracy                           0.98      7815
+   macro avg       0.98      0.98      0.98      7815
+weighted avg       0.98      0.98      0.98      7815
+
+Confusion Matrix:
+[[3517   63]
+ [  89 4146]]
